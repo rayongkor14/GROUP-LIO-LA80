@@ -1,0 +1,211 @@
+{
+  "info": {
+    "_postman_id": "b08d0e25-1239-4751-ad75-e52259cd16f1",
+    "name": "skysync-wb-ferran",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60899748",
+    "_collection_link": "https://go.postman.co/collection/60899748-b08d0e25-1239-4751-ad75-e52259cd16f1?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "wb-01_Get_All_Airports",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/skysync-flight-booking-main/backend/airports.php",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "skysync-flight-booking-main",
+            "backend",
+            "airports.php"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "wb-02-Get_Airline_Airports",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/skysync-flight-booking-main/backend/get_airline_airports.php?airline_id=1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "skysync-flight-booking-main",
+            "backend",
+            "get_airline_airports.php"
+          ],
+          "query": [
+            {
+              "key": "airline_id",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "WB-03_Search_Flight_Valid",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/skysync-flight-booking-main/backend/flight.php?from=1&to=2&date=2026-12-17",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "skysync-flight-booking-main",
+            "backend",
+            "flight.php"
+          ],
+          "query": [
+            {
+              "key": "from",
+              "value": "1"
+            },
+            {
+              "key": "to",
+              "value": "2"
+            },
+            {
+              "key": "date",
+              "value": "2026-12-17"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "WB-04_Search_Flight_Empty",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/skysync-flight-booking-main/backend/flight.php?origin=XYZ&destination=ABC&date=2099-01-01",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "skysync-flight-booking-main",
+            "backend",
+            "flight.php"
+          ],
+          "query": [
+            {
+              "key": "origin",
+              "value": "XYZ"
+            },
+            {
+              "key": "destination",
+              "value": "ABC"
+            },
+            {
+              "key": "date",
+              "value": "2099-01-01"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "WB-05_Get_Dest_Prices",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost/skysync-flight-booking-main/backend/dest_prices.php",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "skysync-flight-booking-main",
+            "backend",
+            "dest_prices.php"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
