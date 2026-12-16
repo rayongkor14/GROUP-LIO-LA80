@@ -1,0 +1,36 @@
+{
+	"id": "6b22dd9a5fcb4638eb6b6d07",
+	"name": "New Collection",
+	"timestamp": "2026-12-16T18:51:06.873Z",
+	"collection_id": "caC6702aEcAd858B994Dd59C",
+	"folder_id": 0,
+	"environment_id": "0",
+	"totalPass": 5,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2026-12-16T18:51:06.165Z",
+	"totalFail": 0,
+	"results": [],
+	"count": 1,
+	"totalTime": 0,
+	"collection": {
+		"requests": [
+			{
+				"id": "baa1D6883a959BaE41cB8936"
+			},
+			{
+				"id": "Ade13b53Dd8BDbca9c5AFF73"
+			},
+			{
+				"id": "aa6316e9937Ff938d7081FF1"
+			},
+			{
+				"id": "4001CA1AB86Daaf7296FEFb2"
+			},
+			{
+				"id": "FafffeC133fE756D885AD79C"
+			}
+		]
+	}
+}
